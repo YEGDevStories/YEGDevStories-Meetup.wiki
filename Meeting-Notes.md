@@ -1,6 +1,7 @@
 This contains the meeting notes for the wiki
 
 ## 2017
+* [09-26 - Meeting Notes](https://github.com/djphan/Large-Scale-Web-Developement-Meetup/wiki/Meeting-Notes---2017-09-26)
 * [10-10 - Meeting Notes](https://github.com/djphan/Large-Scale-Web-Developement-Meetup/wiki/Meeting-Notes---2017-10-10)
 * [10-24 - Meeting Notes](https://github.com/djphan/Large-Scale-Web-Developement-Meetup/wiki/Meeting-Notes---2017-10-24)
 
