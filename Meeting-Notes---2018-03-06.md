@@ -32,11 +32,12 @@ Secondary contact (in case Maggie is OOO): Sylvia Hwang <yongwoo@ualberta.ca>
 # Action items
 * Shanny Lu Book and secure the venue above - Door code: 9941, Washroom code: 8774
 
-Room info, including IT contact: Notification of Event Summary_2018-03-06-13_07_00 copy.pdf
-Address: 10230-Jasper Ave
-University of Alberta Extension 
-Edmonton, Alberta 
-Canada T5J 4P6 
+
+> Room info, including IT contact
+> Address: 10230-Jasper Ave
+> University of Alberta Extension 
+> Edmonton, Alberta 
+> Canada T5J 4P6 
 
 * Notify Kara Wood for food arrangement and on-going RSVP count
   * Will be charged via invoice after the event
