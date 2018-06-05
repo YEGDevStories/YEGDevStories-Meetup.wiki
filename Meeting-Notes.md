@@ -8,3 +8,4 @@ This contains the meeting notes for the wiki
 ## 2018
 * [02-13 - Meeting Notes](https://github.com/djphan/Large-Scale-Web-Developement-Meetup/wiki/Meeting-Notes---2018-02-13)
 * [03-06 - Meeting Notes](https://github.com/djphan/Large-Scale-Web-Developement-Meetup/wiki/Meeting-Notes---2018-03-06)
+* [06-05 - Meeting Notes](https://github.com/YEGDevStories/YEGDevStories-Meetup/wiki/Meeting-Notes-2018-06-05)
