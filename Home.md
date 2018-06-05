@@ -1,1 +1,4 @@
-Welcome to the Large-Scale-Web-Developement-Meetup wiki!
+Welcome to the YEG Dev Stories Wiki
+
+For resources please consult the side bar to the right. 
+
